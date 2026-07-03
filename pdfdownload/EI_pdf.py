@@ -10,6 +10,12 @@ if sys.platform == 'win32':
 
 script_dir = Path(__file__).parent
 
+# 读取版本号
+version_file = script_dir / 'VERSION'
+__version__ = version_file.read_text(encoding='utf-8').strip() if version_file.exists() else 'unknown'
+
+print(f'EI_pdf.py v{__version__}\n')
+
 # 1. 读取所有待下载链接
 doi_file = script_dir / 'Doi.txt'
 urls = [line.strip() for line in doi_file.read_text(encoding='utf-8').splitlines() if line.strip()]
