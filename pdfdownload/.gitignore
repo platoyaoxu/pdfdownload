@@ -1,0 +1,9 @@
+# Downloaded PDFs (copyrighted & large)
+downloads/**/*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Keep folder structure
+!downloads/**/.gitkeep
